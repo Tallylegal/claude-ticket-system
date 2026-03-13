@@ -1,0 +1,18 @@
+{
+  "name": "tally-ticket-agent",
+  "version": "1.0.0",
+  "description": "Agente de IA que procesa tickets de soporte de Tally usando Claude + MCP servers",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js --local",
+    "process": "node index.js --once"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-code": "latest",
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
